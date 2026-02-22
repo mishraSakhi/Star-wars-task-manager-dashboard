@@ -1,70 +1,201 @@
-# Getting Started with Create React App
+Star Wars Task Manager Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based task management dashboard inspired by a Star Wars command center theme.
+The application allows users to create, manage, and analyze tasks through an interactive and animated interface built entirely with React Hooks and custom CSS.
 
-## Available Scripts
+The project focuses on state management, derived data computation, reusable components, UI theming, and performance optimization using modern React patterns.
 
-In the project directory, you can run:
+Overview
 
-### `npm start`
+This dashboard provides:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Full CRUD task management
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+List view and Kanban board view
 
-### `npm test`
+Analytics dashboard
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Dark and light theme toggle
 
-### `npm run build`
+LocalStorage persistence
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Advanced filtering and sorting
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Character-based task assignment system
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+All data is stored locally in the browser using LocalStorage. No backend is required.
 
-### `npm run eject`
+Core Functionality
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Users can:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Create new tasks
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Edit existing tasks
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Delete tasks
 
-## Learn More
+Update task status
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Assign priorities (Low, Medium, High, Critical)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Set due dates
 
-### Code Splitting
+Assign factions
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Assign characters
 
-### Analyzing the Bundle Size
+The application calculates:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Total tasks
 
-### Making a Progressive Web App
+Completed tasks
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+In-progress tasks
 
-### Advanced Configuration
+Critical tasks
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Overdue tasks
 
-### Deployment
+Completion percentage
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Views
+Tasks View
 
-### `npm run build` fails to minify
+Displays tasks in a responsive grid layout with filters for:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Status
+
+Priority
+
+Search
+
+Sorting by due date, priority, or creation date
+
+Kanban Board
+
+Tasks are organized into three columns:
+
+To Do
+
+In Progress
+
+Completed
+
+Status can be updated directly within the board.
+
+Analytics Dashboard
+
+Provides visual insights including:
+
+Priority distribution
+
+Character assignments
+
+Faction breakdown
+
+Completion rate
+
+Technical Stack
+
+React
+
+useState
+
+useEffect
+
+useMemo
+
+useCallback
+
+useRef
+
+LocalStorage
+
+Custom CSS animations
+
+No UI framework or component library was used. The UI and animation system are built from scratch.
+
+State Management
+
+The application makes extensive use of:
+
+useMemo for filtered and sorted task calculations
+
+useCallback for optimized function handling
+
+useRef for notification timer control
+
+Derived state for statistics calculations
+
+A custom useLocalStorage hook for persistence
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/mishraSakhi/Star-wars-task-manager-dashboard.git
+cd Star-wars-task-manager-dashboard
+
+Install dependencies:
+
+npm install
+
+Run locally:
+
+npm start
+
+The application runs at:
+
+http://localhost:3000
+Project Structure
+
+The application is structured around modular React components including:
+
+GlobalCSS
+
+TaskCard
+
+TaskForm
+
+KanbanBoard
+
+AnalyticsView
+
+CharacterShowcase
+
+StatCard
+
+DeleteConfirm
+
+Toast
+
+All logic is maintained in a single structured file for simplicity and clarity.
+
+Persistence
+
+Tasks and theme preferences are saved in LocalStorage using:
+
+sw_tasks_v3
+
+sw_dark_mode
+
+No external database is used.
+
+Purpose
+
+This project demonstrates:
+
+Advanced React Hooks usage
+
+Component composition
+
+UI state derivation
+
+Performance optimization
+
+Theme abstraction
+
+Interactive dashboard design
+
+It serves as a portfolio-level frontend project focused on architecture and user experience rather than simple CRUD implementation.
